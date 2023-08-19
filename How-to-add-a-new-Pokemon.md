@@ -35,6 +35,23 @@ The main things that [the Pokémon Expansion](https://github.com/rh-hideout/poke
 
 # The Graphics
 
+In this tutorial we will be using mewtwo as an example, but if adding your own custom pokemon...
+
+1. Create a new directory in graphics/pokemon/
+Ex.
+```sh
+graphics/pokemon/pikablu
+```
+And add
+anim_front.png (front sprite animation png)
+back.png (back sprite)
+footprint.png (footprint sprite)
+icon.png (party / pokedex icon)
+normal.pal (normal pallet)
+shiny.pal (shiny pallet)
+
+For any additional forms, create a directory with the form name, and ensure there is the same required sprites/pallets in that directory
+
 We will start by copying the folder containing the sprites for Mewtwo and rename it to `mewthree` (pretty meta huh?):
 
 ```sh
