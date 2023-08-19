@@ -43,12 +43,12 @@ Ex.
 graphics/pokemon/pikablu
 ```
 And add
-anim_front.png (front sprite animation png)
-back.png (back sprite)
-footprint.png (footprint sprite)
-icon.png (party / pokedex icon)
-normal.pal (normal pallet)
-shiny.pal (shiny pallet)
+* anim_front.png (front sprite animation png)
+* back.png (back sprite)
+* footprint.png (footprint sprite)
+* icon.png (party / pokedex icon)
+* normal.pal (normal pallet)
+* shiny.pal (shiny pallet)
 
 For any additional forms, create a directory with the form name, and ensure there is the same required sprites/pallets in that directory
 
