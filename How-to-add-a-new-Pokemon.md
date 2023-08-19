@@ -52,6 +52,7 @@ And add
 
 For any additional forms, create a directory with the form name, and ensure there is the same required sprites/pallets in that directory
 
+### Now back to the tutorial
 We will start by copying the folder containing the sprites for Mewtwo and rename it to `mewthree` (pretty meta huh?):
 
 ```sh
