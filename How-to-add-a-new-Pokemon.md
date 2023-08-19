@@ -1,6 +1,6 @@
 This is a modified version of [the original tutorial about adding new Pokémon species available in Pokeemerald's wiki](https://github.com/pret/pokeemerald/wiki/How-to-add-a-new-Pokémon-species).
 
-"*Despite the persistent rumors about an incredibly strong third form of Mew hiding somewhere, it actually wasn't possible to catch it... OR WAS IT?*
+*Modified the tutorial from the official repo*
 
 *In this tutorial, we will add a new Pokémon species to the game.*"
 
